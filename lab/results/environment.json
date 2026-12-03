@@ -1,0 +1,65 @@
+{
+  "captured_at": "2026-12-03T16:08:12+07:00",
+  "python": "3.11.18",
+  "platform": "Windows-10-10.0.26200-SP0",
+  "pytest": "8.4.2",
+  "numpy": "2.0.2",
+  "base_commit": "928a42e5b4e957af73319e24a3b80dc112491c88",
+  "template_sha256": "620232ea738d0ad57452db41ec45afb5ddccd5425ba67b5686adc0ba1311f6ca",
+  "commands": [
+    {
+      "log": "frozen.txt",
+      "arguments": [
+        "lab/tools/check_frozen.py"
+      ],
+      "exit_code": 0
+    },
+    {
+      "log": "smoke.txt",
+      "arguments": [
+        "lab/src/template.py"
+      ],
+      "exit_code": 0
+    },
+    {
+      "log": "pytest-core.txt",
+      "arguments": [
+        "lab/tools/test_lab.py",
+        "lab/tests/autograder",
+        "-q",
+        "-m",
+        "not stretch"
+      ],
+      "exit_code": 0
+    },
+    {
+      "log": "pytest-edge.txt",
+      "arguments": [
+        "lab/tools/test_lab.py",
+        "lab/tests/test_edge_cases.py",
+        "lab/tests/test_frozen.py",
+        "-q"
+      ],
+      "exit_code": 0
+    },
+    {
+      "log": "pytest-stretch.txt",
+      "arguments": [
+        "lab/tools/test_lab.py",
+        "lab/tests/autograder",
+        "-q",
+        "-m",
+        "stretch"
+      ],
+      "exit_code": 0
+    }
+  ],
+  "runtime_checks": {
+    "duplicate_content_embedded_once": true,
+    "identical_rerun_has_zero_embed_calls": true,
+    "changed_text_same_id_gets_new_vector": true,
+    "different_model_gets_new_vector": true,
+    "different_dimension_preserves_old_vector": true,
+    "inputs_not_mutated": true
+  }
+}

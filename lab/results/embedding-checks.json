@@ -1,0 +1,8 @@
+{
+  "duplicate_content_embedded_once": true,
+  "identical_rerun_has_zero_embed_calls": true,
+  "changed_text_same_id_gets_new_vector": true,
+  "different_model_gets_new_vector": true,
+  "different_dimension_preserves_old_vector": true,
+  "inputs_not_mutated": true
+}
